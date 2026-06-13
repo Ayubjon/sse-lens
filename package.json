@@ -1,0 +1,37 @@
+{
+  "name": "sse-lens",
+  "version": "0.1.0",
+  "description": "Decode, reconstruct and validate captured OpenAI / Anthropic streaming (SSE) responses. Zero dependencies, CLI + library.",
+  "type": "module",
+  "bin": {
+    "sse-lens": "bin/sse-lens.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "sse",
+    "openai",
+    "anthropic",
+    "streaming",
+    "server-sent-events",
+    "debugging",
+    "cli",
+    "tool-calls"
+  ],
+  "author": "Ayubjon",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
